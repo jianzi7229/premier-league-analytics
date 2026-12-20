@@ -1,0 +1,168 @@
+{
+  "season": "2025/26",
+  "source": "official",
+  "source_url": "https://footballapi.pulselive.com/football/stats/ranked/players/goals?comp=1&compSeasons=777",
+  "note": "英超官网官方数据接口抓取的进球榜 Top 20 快照",
+  "rows": [
+    {
+      "rank": 1,
+      "name": "Erling Haaland",
+      "team": "Manchester City",
+      "goals": 27.0,
+      "position": "Centre Striker",
+      "nationality": "Norway"
+    },
+    {
+      "rank": 2,
+      "name": "Igor Thiago",
+      "team": "Brentford",
+      "goals": 22.0,
+      "position": "Striker",
+      "nationality": "Brazil"
+    },
+    {
+      "rank": 3,
+      "name": "Antoine Semenyo",
+      "team": "Manchester City",
+      "goals": 17.0,
+      "position": "Left/Right Winger",
+      "nationality": "Ghana"
+    },
+    {
+      "rank": 4,
+      "name": "Ollie Watkins",
+      "team": "Aston Villa",
+      "goals": 16.0,
+      "position": "Left/Centre/Right Second Striker",
+      "nationality": "England"
+    },
+    {
+      "rank": 5,
+      "name": "Morgan Gibbs-White",
+      "team": "Nottingham Forest",
+      "goals": 15.0,
+      "position": "Centre Central Midfielder",
+      "nationality": "England"
+    },
+    {
+      "rank": 5,
+      "name": "João Pedro",
+      "team": "Chelsea",
+      "goals": 15.0,
+      "position": "Centre Striker",
+      "nationality": "Brazil"
+    },
+    {
+      "rank": 7,
+      "name": "Dominic Calvert-Lewin",
+      "team": "Leeds United",
+      "goals": 14.0,
+      "position": "Striker",
+      "nationality": "England"
+    },
+    {
+      "rank": 7,
+      "name": "Viktor Gyökeres",
+      "team": "Arsenal",
+      "goals": 14.0,
+      "position": "Striker",
+      "nationality": "Sweden"
+    },
+    {
+      "rank": 9,
+      "name": "Junior Kroupi",
+      "team": "Bournemouth",
+      "goals": 13.0,
+      "position": "Striker",
+      "nationality": "France"
+    },
+    {
+      "rank": 9,
+      "name": "Danny Welbeck",
+      "team": "Chelsea",
+      "goals": 13.0,
+      "position": "Centre Striker",
+      "nationality": "England"
+    },
+    {
+      "rank": 11,
+      "name": "Jean-Philippe Mateta",
+      "team": "Crystal Palace",
+      "goals": 12.0,
+      "position": "Centre Striker",
+      "nationality": "France"
+    },
+    {
+      "rank": 12,
+      "name": "Richarlison",
+      "team": "Tottenham Hotspur",
+      "goals": 11.0,
+      "position": "Left/Centre/Right Second Striker",
+      "nationality": "Brazil"
+    },
+    {
+      "rank": 12,
+      "name": "Hugo Ekitiké",
+      "team": "Liverpool",
+      "goals": 11.0,
+      "position": "Centre Striker",
+      "nationality": "France"
+    },
+    {
+      "rank": 12,
+      "name": "Zian Flemming",
+      "team": "Ipswich Town",
+      "goals": 11.0,
+      "position": "Centre Striker",
+      "nationality": "Netherlands"
+    },
+    {
+      "rank": 12,
+      "name": "Bryan Mbeumo",
+      "team": "Manchester United",
+      "goals": 11.0,
+      "position": "Right Winger",
+      "nationality": "Cameroon"
+    },
+    {
+      "rank": 12,
+      "name": "Benjamin Sesko",
+      "team": "Manchester United",
+      "goals": 11.0,
+      "position": "Striker",
+      "nationality": "Slovenia"
+    },
+    {
+      "rank": 17,
+      "name": "Enzo Fernández",
+      "team": "Manchester City",
+      "goals": 10.0,
+      "position": "Centre Central Midfielder",
+      "nationality": "Argentina"
+    },
+    {
+      "rank": 17,
+      "name": "Cole Palmer",
+      "team": "Chelsea",
+      "goals": 10.0,
+      "position": "Attacking Midfielder",
+      "nationality": "England"
+    },
+    {
+      "rank": 17,
+      "name": "Morgan Rogers",
+      "team": "Chelsea",
+      "goals": 10.0,
+      "position": "Attacking Midfielder",
+      "nationality": "England"
+    },
+    {
+      "rank": 17,
+      "name": "Matheus Cunha",
+      "team": "Manchester United",
+      "goals": 10.0,
+      "position": "Left/Centre Second Striker",
+      "nationality": "Brazil"
+    }
+  ]
+}

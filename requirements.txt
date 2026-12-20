@@ -1,3 +1,8 @@
-pandas
-requests
-beautifulsoup4 
+# 运行时依赖。
+# 说明：pandas 仅在需要 DataFrame 输出时使用；核心抓取只用 requests + beautifulsoup4。
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5
+pandas>=2.0,<3
+
+# 开发/测试
+pytest>=7.4,<9

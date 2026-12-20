@@ -1,0 +1,49 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---- Node ----
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ---- 数据产物 ----
+# 抓取缓存（可能含第三方站点内容，不入库）
+data/cache/
+# 运行产物
+*.csv
+!data/samples/*.csv
+premier_league_transfers.csv
+
+# ---- 秘密与本地配置 ----
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# ---- 编辑器与系统 ----
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# ---- 个人数据 ----
+recent_foods.txt
+foods.csv

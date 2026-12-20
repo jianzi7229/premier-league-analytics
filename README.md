@@ -2,9 +2,9 @@
 
 一个纯 Python 的英超数据工具包：**官方数据接口 + Transfermarkt 转会抓取 + 可追溯的数据来源标注**。
 
-> 原仓库 `today-eat` 曾是「今日吃什么」+「足球分析」的混合体，
-> 其中食物推荐部分已被独立项目 [lunch-picker](../../lunch-picker) 取代，
-> 本仓库现在专注于英超数据分析。
+> 本仓库前身是 `today-eat`（曾为「今日吃什么」+「足球分析」的混合体），
+> 现已更名为 `premier-league-analytics` 并专注于英超数据分析。
+> 食物推荐部分已由独立项目 [lunch-picker](https://github.com/jianzi7229/lunch-picker) 取代。
 
 ---
 
